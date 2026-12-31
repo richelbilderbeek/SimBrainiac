@@ -2,7 +2,7 @@
 site_name = "SimBrainiac"
 site_url = "https://richelbilderbeek.github.io/SimBrainiac/"
 repo_url = "https://github.com/richelbilderbeek/SimBrainiac"
-edit_uri = "blob/master/docs/"
+edit_uri = "blob/main/docs/"
 
 # Count visitors per page with GoatCounter, see docs/javascripts/goatcounter.js
 extra_javascript = [
